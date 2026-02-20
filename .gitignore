@@ -1,0 +1,8 @@
+build/
+refs/
+sdkconfig.old
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
